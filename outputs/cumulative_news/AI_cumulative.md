@@ -1,7 +1,74 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-18 02:13
+**最后更新时间**: 2026-12-18 10:57
+
+---
+
+## 🆕 最新更新 (2026-12-18 10:57)
+### 📰 来源: [雷峰网](https://www.leiphone.com/feed)
+
+#### [金山世游《鹅鸭杀》入选2026年度精选移动游戏案例](https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html)
+**发布时间**: 2026-12-18 16:28
+
+#### [食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖](https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html)
+**发布时间**: 2026-12-18 15:34
+
+#### [GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程](https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html)
+**发布时间**: 2026-12-18 14:12
+
+#### [独家丨AWS 大中华区多位 L8 高管分工大调整](https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html)
+**发布时间**: 2026-12-18 14:10
+
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models](https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/)
+**发布时间**: 2026-12-18 08:24
+
+#### [CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises](https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/)
+**发布时间**: 2026-12-18 02:26
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-18日刊](https://hex2077.dev/docs/2026-12/2026-12-18/)
+**发布时间**: 2026-12-18 05:04
+
+### 📰 来源: [Hugging Face Blog](https://huggingface.co/blog/feed.xml)
+
+#### [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
+**发布时间**: 2026-12-18 05:00
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API](https://www.qbitai.com/2026/12/517829.html)
+**发布时间**: 2026-12-17 11:50
+
+#### [还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理](https://www.qbitai.com/2026/12/517821.html)
+**发布时间**: 2026-12-17 11:48
+
+#### [DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片](https://www.qbitai.com/2026/12/517805.html)
+**发布时间**: 2026-12-17 10:54
+
+#### [迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径](https://www.qbitai.com/2026/12/517786.html)
+**发布时间**: 2026-12-17 10:00
+
+#### [AIROB消费级四足机器人Brio首次公开亮相](https://www.qbitai.com/2026/12/517780.html)
+**发布时间**: 2026-12-17 09:49
+
+#### [OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人](https://www.qbitai.com/2026/12/517765.html)
+**发布时间**: 2026-12-17 09:34
+
+#### [762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？](https://www.qbitai.com/2026/12/517698.html)
+**发布时间**: 2026-12-17 07:50
+
+#### [OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！](https://www.qbitai.com/2026/12/517693.html)
+**发布时间**: 2026-12-17 06:04
+
+#### [覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力](https://www.qbitai.com/2026/12/517687.html)
+**发布时间**: 2026-12-17 05:39
+
+#### [腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流](https://www.qbitai.com/2026/12/517675.html)
+**发布时间**: 2026-12-17 03:24
 
 ---
 
