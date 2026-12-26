@@ -1,7 +1,44 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-25 11:57
+**最后更新时间**: 2026-12-26 03:18
+
+---
+
+## 🆕 最新更新 (2026-12-26 03:18)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……](https://www.tmtpost.com/8253848.html)
+**发布时间**: 2026-12-26 11:02
+
+#### [PICO卖到15999，AI能救VR吗？](https://www.tmtpost.com/8253789.html)
+**发布时间**: 2026-12-26 10:33
+
+#### [京东纾困追觅背后](https://www.tmtpost.com/8253728.html)
+**发布时间**: 2026-12-26 10:14
+
+#### [Edge AI Daily 早报（12月26日）](https://www.tmtpost.com/8253813.html)
+**发布时间**: 2026-12-26 09:17
+
+#### [Steve Jurvetson Says AI Is “More Like Parenting Than Programming”](https://www.tmtpost.com/8253796.html)
+**发布时间**: 2026-12-26 00:13
+
+#### [扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”](https://www.tmtpost.com/8253575.html)
+**发布时间**: 2026-12-25 20:43
+
+#### [沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报](https://www.tmtpost.com/8253478.html)
+**发布时间**: 2026-12-25 20:35
+
+#### [欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线](https://www.tmtpost.com/8253648.html)
+**发布时间**: 2026-12-25 20:29
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践](https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-26 10:01
+
+#### [GitHub 推出用于跨设备 AI 代理会话的代理主机协议](https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-26 10:00
 
 ---
 
