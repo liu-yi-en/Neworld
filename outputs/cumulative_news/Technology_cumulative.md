@@ -1,7 +1,90 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-28 13:56
+**最后更新时间**: 2026-12-29 04:49
+
+---
+
+## 🆕 最新更新 (2026-12-29 04:49)
+### 📰 来源: [钛媒体](https://www.tmtpost.com/rss)
+
+#### [这一年，AI办公里的钱、人和时间](https://www.tmtpost.com/8256163.html)
+**发布时间**: 2026-12-29 12:24
+
+#### [开了一场选题会，够三个AI干多少活？](https://www.tmtpost.com/8256102.html)
+**发布时间**: 2026-12-29 12:11
+
+#### [安芯网盾姜向前：AI安全时代，一根火柴就可能点燃一栋大楼](https://www.tmtpost.com/8255946.html)
+**发布时间**: 2026-12-29 11:45
+
+#### [OpenAI连发8篇论文，剑指世界七大数学难题之一](https://www.tmtpost.com/8256147.html)
+**发布时间**: 2026-12-29 11:42
+
+#### [盘点丨2026年，谁的IPO梦碎了？](https://www.tmtpost.com/8256023.html)
+**发布时间**: 2026-12-29 11:03
+
+#### [当所有人穿同一件黑羽绒服：冬季穿搭的"去统一化"实验](https://www.tmtpost.com/8256028.html)
+**发布时间**: 2026-12-29 10:32
+
+#### [今日图表：美国运通可能会迎来强势回归](https://www.tmtpost.com/8256075.html)
+**发布时间**: 2026-12-29 10:16
+
+#### [从四轮到两轮，这届打工人不再困在通勤里](https://www.tmtpost.com/8255604.html)
+**发布时间**: 2026-12-29 10:07
+
+#### [苹果的AI投入策略帮助它赢下2026，更聪明的Siri或许能助力2027](https://www.tmtpost.com/8256019.html)
+**发布时间**: 2026-12-29 09:54
+
+#### [为什么Visa有望迎来自2019年以来表现最好的一年](https://www.tmtpost.com/8255995.html)
+**发布时间**: 2026-12-29 09:39
+
+#### [汽车代工，困在第一代](https://www.tmtpost.com/8255850.html)
+**发布时间**: 2026-12-29 09:27
+
+#### [芯片股尾盘由跌转涨，美国芯片法案的许可条件何时明确](https://www.tmtpost.com/8255957.html)
+**发布时间**: 2026-12-29 09:26
+
+#### [2026年，国产大模型企业的“大结果”](https://www.tmtpost.com/8255748.html)
+**发布时间**: 2026-12-29 09:10
+
+#### [Edge AI Daily 早报（12月29日）](https://www.tmtpost.com/8255865.html)
+**发布时间**: 2026-12-29 08:23
+
+#### [【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》](https://www.tmtpost.com/8255807.html)
+**发布时间**: 2026-12-29 07:20
+
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI](https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 12:00
+
+#### [从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫](https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 11:57
+
+#### [从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率](https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 11:47
+
+#### [谷歌 ML Kit Decisions API：为 Android 带来基于文本与图像的快速决策能力](https://www.infoq.cn/article/b6XVwu0y7Lv1WlTaaz7d?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 11:00
+
+#### [3位工程师如何驾驭Agent军团？](https://www.infoq.cn/video/WDduD8NBBlpuBmmbf7EF?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 10:17
+
+#### [Prettier 迁移实验：迁到 Rust 后，最大的提速竟来自省掉 Node.js 启动](https://www.infoq.cn/article/2J6aqdlKGzGYBi9C2kmf?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-29 10:00
+
+### 📰 来源: [少数派科技资讯](https://sspai.com/feed)
+
+#### [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
+**发布时间**: 2026-12-29 10:39
+
+#### [派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
+**发布时间**: 2026-12-29 08:26
+
+### 📰 来源: [逛逛Github](https://wechat2rss.bestblogs.dev/feed/38be32e5376d852c13d3383e4d7a757fd9a55ff6.xml)
+
+#### [GPT-6.3 Astra 是不是变傻了？我发现了一个有意思的开源项目。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539336&idx=1&sn=0218a3506acfeef988e37c4f54f76ed6)
+**发布时间**: 2026-12-28 11:43
 
 ---
 
