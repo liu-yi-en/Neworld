@@ -1,7 +1,18 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-30 03:15
+**最后更新时间**: 2026-12-30 12:47
+
+---
+
+## 🆕 最新更新 (2026-12-30 12:47)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [What Is an Agent Harness? How It Works, What It Costs and Where It Fails](https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/)
+**发布时间**: 2026-12-30 10:56
+
+#### [Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing](https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/)
+**发布时间**: 2026-12-30 10:43
 
 ---
 
