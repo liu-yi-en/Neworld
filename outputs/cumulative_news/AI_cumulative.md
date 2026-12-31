@@ -1,7 +1,78 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:19
-**最后更新时间**: 2026-12-30 12:47
+**最后更新时间**: 2026-12-31 12:53
+
+---
+
+## 🆕 最新更新 (2026-12-31 12:53)
+### 📰 来源: [MarkTechPost](https://www.marktechpost.com/feed/)
+
+#### [AI in 2027: What to Expect, and How We Got Here From 2020](https://www.marktechpost.com/2026/12/31/ai-in-2027/)
+**发布时间**: 2026-12-31 10:33
+
+#### [Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models](https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/)
+**发布时间**: 2026-12-31 08:32
+
+#### [15 Best Agent Harnesses Compared: Same Model, Different Bill](https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/)
+**发布时间**: 2026-12-30 22:40
+
+#### [Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents](https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/)
+**发布时间**: 2026-12-30 18:15
+
+### 📰 来源: [量子位](https://www.qbitai.com/feed)
+
+#### [200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了](https://www.qbitai.com/2026/12/520277.html)
+**发布时间**: 2026-12-31 03:41
+
+#### [威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地](https://www.qbitai.com/2026/12/520260.html)
+**发布时间**: 2026-12-31 03:16
+
+#### [这款空间相机抢先打入硅谷供应链，数据荒有解了！](https://www.qbitai.com/2026/12/520243.html)
+**发布时间**: 2026-12-30 13:32
+
+#### [国产GPU高光时刻：这片晶圆，纯国产的！](https://www.qbitai.com/2026/12/520127.html)
+**发布时间**: 2026-12-30 11:51
+
+#### [元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂](https://www.qbitai.com/2026/12/520116.html)
+**发布时间**: 2026-12-30 10:13
+
+#### [高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%](https://www.qbitai.com/2026/12/520106.html)
+**发布时间**: 2026-12-30 08:09
+
+#### [小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型](https://www.qbitai.com/2026/12/520099.html)
+**发布时间**: 2026-12-30 07:52
+
+#### [B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐](https://www.qbitai.com/2026/12/520088.html)
+**发布时间**: 2026-12-30 06:13
+
+#### [阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一](https://www.qbitai.com/2026/12/520085.html)
+**发布时间**: 2026-12-30 06:06
+
+#### [周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系](https://www.qbitai.com/2026/12/520070.html)
+**发布时间**: 2026-12-29 09:43
+
+### 📰 来源: [AI洞察日报 RSS Feed](https://justlovemaki.github.io/CloudFlare-AI-Insight-Daily/rss.xml)
+
+#### [2026-12-31日刊](https://hex2077.dev/docs/2026-12/2026-12-31/)
+**发布时间**: 2026-12-31 03:19
+
+#### [2026-12-30日刊](https://hex2077.dev/docs/2026-12/2026-12-30/)
+**发布时间**: 2026-12-30 03:28
+
+### 📰 来源: [AWS Machine Learning Blog](https://aws.amazon.com/blogs/machine-learning/feed/)
+
+#### [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
+**发布时间**: 2026-12-30 23:30
+
+#### [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/)
+**发布时间**: 2026-12-30 19:26
+
+#### [Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/)
+**发布时间**: 2026-12-30 16:32
+
+#### [From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/)
+**发布时间**: 2026-12-30 16:30
 
 ---
 
