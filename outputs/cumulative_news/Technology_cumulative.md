@@ -1,7 +1,29 @@
 # 累积新闻汇总
 
 **首次创建时间**: 2025-07-06 04:20
-**最后更新时间**: 2026-12-31 12:54
+**最后更新时间**: 2027-01-01 03:47
+
+---
+
+## 🆕 最新更新 (2027-01-01 03:47)
+### 📰 来源: [InfoQ 中文网](https://www.infoq.cn/feed)
+
+#### [Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量](https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article)
+**发布时间**: 2027-01-01 11:00
+
+#### [Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议](https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article)
+**发布时间**: 2027-01-01 10:00
+
+#### [Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤](https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 22:53
+
+#### [一觉醒来被 CTO 灵魂拷问：Jira 创始人亲测无人软件工厂，揭秘行业烧掉十万美元 Token 却全盘搞砸的真相](https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article)
+**发布时间**: 2026-12-31 22:44
+
+### 📰 来源: [极客公园](https://www.geekpark.net/rss)
+
+#### [SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁](http://www.geekpark.net/news/376244)
+**发布时间**: 2027-01-01 08:44
 
 ---
 
